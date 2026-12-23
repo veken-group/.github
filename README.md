@@ -11,8 +11,8 @@ This repository hosts the GitHub organization profile and default community heal
 ├── profile/
 │   ├── README.md              # Organization homepage rendered at github.com/veken-group
 │   └── assets/
-│       ├── hero-light.svg     # Light-mode vector header banner
-│       └── hero-dark.svg      # Dark-mode vector header banner
+│       ├── banner-light.png   # Transparent light-mode brand banner
+│       └── banner-dark.png    # Transparent dark-mode brand banner
 ├── CONTRIBUTING.md            # Default contribution guidelines
 ├── SECURITY.md                # Default security disclosure policy
 ├── CODE_OF_CONDUCT.md         # Default community code of conduct

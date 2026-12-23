@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="维科集团数智中心 — Veken Group Digital Intelligence Center">
+  <defs>
+    <clipPath id="card-clip-dark">
+      <rect x="0.5" y="0.5" width="1199" height="319" rx="12" ry="12"/>
+    </clipPath>
+    <pattern id="dot-grid-dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.9" fill="#30363D" opacity="0.75"/>
+    </pattern>
+    <linearGradient id="grid-fade-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#11161D" stop-opacity="1"/>
+      <stop offset="48%" stop-color="#11161D" stop-opacity="0.92"/>
+      <stop offset="68%" stop-color="#11161D" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#11161D" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="line-fade-v-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#11161D" stop-opacity="0.8"/>
+      <stop offset="18%" stop-color="#11161D" stop-opacity="0"/>
+      <stop offset="82%" stop-color="#11161D" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#11161D" stop-opacity="0.8"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#card-clip-dark)">
+    <!-- Base canvas -->
+    <rect x="0" y="0" width="1200" height="320" fill="#11161D"/>
+
+    <!-- Subtle architectural dot matrix confined to right visual zone -->
+    <rect x="520" y="0" width="680" height="320" fill="url(#dot-grid-dark)"/>
+    <rect x="520" y="0" width="680" height="320" fill="url(#grid-fade-dark)"/>
+    <rect x="520" y="0" width="680" height="320" fill="url(#line-fade-v-dark)"/>
+
+    <!-- Subtle vertical divider accentuating left-right balance -->
+    <line x1="652" y1="36" x2="652" y2="284" stroke="#21262D" stroke-width="1"/>
+
+    <!-- ==================== LEFT COLUMN: IDENTITY ==================== -->
+    <!-- Signature Veken dual-tone bar -->
+    <rect x="56" y="54" width="28" height="4" rx="2" fill="#E62129"/>
+    <rect x="88" y="54" width="16" height="4" rx="2" fill="#3B82F6"/>
+    <text x="116" y="60" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" letter-spacing="1.2" fill="#8B949E">VEKEN GROUP · EST. 1905</text>
+
+    <!-- Primary Chinese Title -->
+    <text x="56" y="124" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="40" font-weight="600" letter-spacing="-0.4" fill="#F0F6FC">维科集团数智中心</text>
+
+    <!-- English Subheadline -->
+    <text x="56" y="160" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="500" letter-spacing="-0.1" fill="#A3B0BE">Veken Group Digital Intelligence Center</text>
+
+    <!-- One-line Engineering Thesis -->
+    <text x="56" y="198" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="400" fill="#7D8590">Enterprise AI Infrastructure  ·  MCP Tooling  ·  Observable Systems</text>
+
+    <!-- Bottom divider line for calm editorial anchor -->
+    <line x1="56" y1="238" x2="588" y2="238" stroke="#21262D" stroke-width="1"/>
+
+    <!-- Bottom metadata row -->
+    <g font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="400" fill="#7D8590">
+      <text x="56" y="264">Ningbo, China</text>
+      <circle cx="163" cy="260" r="1.5" fill="#3B434F"/>
+      <text x="179" y="264">github.com/veken-group</text>
+      <circle cx="349" cy="260" r="1.5" fill="#3B434F"/>
+      <text x="365" y="264">veken.com</text>
+    </g>
+
+    <!-- ==================== RIGHT COLUMN: TOPOLOGY SCHEMATIC ==================== -->
+    <!-- Quiet section label -->
+    <text x="688" y="60" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" letter-spacing="1.0" fill="#7D8590">TOOL GOVERNANCE TOPOLOGY</text>
+
+    <!-- Orthogonal routing connectors (behind nodes) -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Left -> Center (AI Agents) -->
+      <path d="M 796 128 H 812 V 162 H 824" stroke="#30363D" stroke-width="1.25"/>
+      <!-- Left -> Center (IDE Clients, primary blue flow) -->
+      <path d="M 796 204 H 812 V 174 H 824" stroke="#3B82F6" stroke-opacity="0.62" stroke-width="1.35"/>
+
+      <!-- Center -> Right (MCP Servers, primary blue flow) -->
+      <path d="M 984 156 H 1001 V 104 H 1018" stroke="#3B82F6" stroke-opacity="0.62" stroke-width="1.35"/>
+      <!-- Center -> Right (Enterprise APIs) -->
+      <path d="M 984 168 H 1018" stroke="#30363D" stroke-width="1.25"/>
+      <!-- Center -> Right (OTel Telemetry) -->
+      <path d="M 984 180 H 1001 V 232 H 1018" stroke="#30363D" stroke-width="1.25"/>
+    </g>
+
+    <!-- Junction & terminal dots -->
+    <circle cx="812" cy="162" r="2" fill="#484F58"/>
+    <circle cx="812" cy="174" r="2" fill="#3B82F6" opacity="0.82"/>
+    <circle cx="1001" cy="104" r="2" fill="#3B82F6" opacity="0.82"/>
+    <circle cx="1001" cy="168" r="2" fill="#484F58"/>
+    <circle cx="1001" cy="232" r="2" fill="#484F58"/>
+
+    <!-- Left input column (Clients) -->
+    <!-- Node 1: AI Agents -->
+    <g>
+      <rect x="688" y="108" width="108" height="40" rx="8" fill="#161B22" stroke="#2D333B" stroke-width="1"/>
+      <circle cx="704" cy="128" r="2.75" fill="#6E7681"/>
+      <text x="715" y="132" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#C9D1D9">AI Agents</text>
+    </g>
+    <!-- Node 2: IDE Clients -->
+    <g>
+      <rect x="688" y="184" width="108" height="40" rx="8" fill="#161B22" stroke="#2D333B" stroke-width="1"/>
+      <circle cx="704" cy="204" r="2.75" fill="#3B82F6"/>
+      <text x="715" y="208" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#C9D1D9">IDE Clients</text>
+    </g>
+
+    <!-- Center focal node: Veken MCP Gateway -->
+    <g>
+      <rect x="824" y="130" width="160" height="76" rx="10" fill="#1B222C" stroke="#3B434F" stroke-width="1.25"/>
+      <!-- Crisp top accent stripe in Veken Red + calibrated Blue -->
+      <rect x="840" y="130" width="28" height="3" rx="1.5" fill="#E62129"/>
+      <rect x="872" y="130" width="12" height="3" rx="1.5" fill="#3B82F6"/>
+      <!-- Status dot + node title -->
+      <circle cx="842" cy="158" r="3" fill="#EF4444"/>
+      <text x="853" y="162" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#F0F6FC">MCP Gateway</text>
+      <text x="840" y="184" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="400" fill="#8B949E">/mcp · /mcp/{slug}</text>
+    </g>
+
+    <!-- Right upstream column -->
+    <!-- Node 3: MCP Servers -->
+    <g>
+      <rect x="1018" y="84" width="132" height="40" rx="8" fill="#161B22" stroke="#2D333B" stroke-width="1"/>
+      <circle cx="1034" cy="104" r="2.75" fill="#3B82F6"/>
+      <text x="1045" y="108" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#C9D1D9">MCP Servers</text>
+    </g>
+    <!-- Node 4: Enterprise APIs -->
+    <g>
+      <rect x="1018" y="148" width="132" height="40" rx="8" fill="#161B22" stroke="#2D333B" stroke-width="1"/>
+      <circle cx="1034" cy="168" r="2.75" fill="#6E7681"/>
+      <text x="1045" y="172" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#C9D1D9">Enterprise APIs</text>
+    </g>
+    <!-- Node 5: OTel Telemetry -->
+    <g>
+      <rect x="1018" y="212" width="132" height="40" rx="8" fill="#161B22" stroke="#2D333B" stroke-width="1"/>
+      <circle cx="1034" cy="232" r="2.75" fill="#6E7681"/>
+      <text x="1045" y="236" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#C9D1D9">OTel Telemetry</text>
+    </g>
+
+    <!-- Bottom schematic column caption -->
+    <g font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#5D6673">
+      <text x="742" y="264" text-anchor="middle">CLIENTS</text>
+      <text x="904" y="264" text-anchor="middle">UNIFIED ENTRY</text>
+      <text x="1081" y="264" text-anchor="middle">UPSTREAM &amp; AUDIT</text>
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="12" ry="12" fill="none" stroke="#262C36" stroke-width="1"/>
+</svg>

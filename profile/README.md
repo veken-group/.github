@@ -4,41 +4,25 @@
   <img alt="维科集团数智中心 — Veken Group Digital Intelligence Center" src="./assets/hero-light.svg" width="100%">
 </picture>
 
-**维科集团数智中心**致力于构建集团级 AI 工程基础设施、统一工具治理网关与企业数字化平台。承继维科集团自 1905 年以来的实业积淀，以稳定、可观测、可扩展的工程实践赋能新能源、新材料与现代制造业务。
+**维科集团数智中心**专注于企业级 AI 基础设施、算力与工具网关以及全栈工程体系建设，承继维科集团自 1905 年以来的实业积淀，为新能源、新材料与现代制造提供稳定、可观测的数智底座。
 
-The **Digital Intelligence Center** of [Veken Group](https://www.veken.com) (est. 1905, Ningbo, China). We build enterprise AI infrastructure, MCP tooling, and observable full-stack engineering systems.
+The **Digital Intelligence Center** of [Veken Group](https://www.veken.com) (est. 1905, Ningbo, China) — building enterprise AI gateways, developer tooling, and observable engineering platforms.
 
-## 核心方向 · Focus Areas
+## 开源项目 · Repositories
 
-| 方向 / Area | 说明 / Scope |
-| :--- | :--- |
-| **AI & Agent Infrastructure**<br>AI 与智能体基础设施 | 集团级 MCP 统一网关、工具目录同步、场景化虚拟入口与编码智能体工作流工程化。 |
-| **Enterprise Engineering**<br>企业级应用平台 | 基于 Go、TypeScript 与 Nuxt 的前后端一体化业务与中台系统建设。 |
-| **Observability & Governance**<br>可观测与治理体系 | 基于 OpenTelemetry 的全链路追踪、健康监测、调用审计与运行可靠性保障。 |
-
-## 开源与精选项目 · Projects
-
-| 项目 / Repository | 类型 | 简介 / Description |
+| Repository | Stack | Description |
 | :--- | :--- | :--- |
-| [`mcp-gateway`](https://github.com/veken-group/mcp-gateway) | `Original` | 集团 MCP 工具统一入口，支持上游 Server 注册与定时同步、场景化虚拟入口 `/mcp/{slug}`、健康检查与 OpenTelemetry 观测（`Go` `Nuxt` `OTel`）。 |
-| [`html-ppt-skill`](https://github.com/veken-group/html-ppt-skill) | `Curated` | 面向编码智能体的 HTML 演示文稿生成技能与多主题布局模板（`Agent Skill`）。 |
-| [`awesome-design-md`](https://github.com/veken-group/awesome-design-md) | `Curated` | 面向 AI 编程工具的 `DESIGN.md` 设计规范参考合集（`Design System`）。 |
+| [`mcp-gateway`](https://github.com/veken-group/mcp-gateway) | `Go`&nbsp;`Nuxt`&nbsp;`OTel` | 集团 MCP 工具统一网关 — 上游 Server 自动同步、场景化虚拟入口 `/mcp/{slug}`、健康监测与 OpenTelemetry 全链路观测。 |
+| [`llm-gateway`](https://github.com/veken-group/llm-gateway) | `Go`&nbsp;`Bifrost`&nbsp;`Nuxt` | 企业级大模型算力网关（CloseAI）— Go 控制面 + Bifrost 数据面，支持 OpenAI / Anthropic 协议转发、Virtual Key 鉴权与流量可观测。 |
 
-## 技术栈 · Engineering Stack
+## 工程方向 · Focus & Stack
 
-| 领域 / Layer | 技术与工具 / Technologies |
-| :--- | :--- |
-| **Backend & Infrastructure** | `Go` `MCP` `SQLite` `PostgreSQL` `Docker` |
-| **Frontend & UI** | `TypeScript` `Nuxt` `Vue` `Tailwind CSS` |
-| **Observability & AI** | `OpenTelemetry` `Agent Skills` `Tool Governance` |
-
-## 协作与规范 · Connect & Governance
-
-- **集团官网 / Website**：[www.veken.com](https://www.veken.com)
-- **贡献指南 / Contributing**：[CONTRIBUTING.md](https://github.com/veken-group/.github/blob/main/CONTRIBUTING.md)
-- **安全报告 / Security**：[SECURITY.md](https://github.com/veken-group/.github/blob/main/SECURITY.md)
-- **行为准则 / Code of Conduct**：[CODE_OF_CONDUCT.md](https://github.com/veken-group/.github/blob/main/CODE_OF_CONDUCT.md)
+- **AI Gateways & Tooling** — Unified MCP tool governance (`mcp-gateway`) and enterprise LLM compute gateway (`llm-gateway`, OpenAI / Anthropic, Bifrost).
+- **Full-Stack Engineering** — `Go` · `TypeScript` · `Nuxt 4` · `Vue` · `PostgreSQL` · `SQLite` · `Docker`
+- **Observability & Reliability** — `OpenTelemetry` · Virtual Keys · RBAC · Health Checks · Audit Trails
 
 ---
+
+[veken.com](https://www.veken.com) · [Contributing](https://github.com/veken-group/.github/blob/main/CONTRIBUTING.md) · [Security](https://github.com/veken-group/.github/blob/main/SECURITY.md) · [Code of Conduct](https://github.com/veken-group/.github/blob/main/CODE_OF_CONDUCT.md)
 
 <sub>Veken Group Digital Intelligence Center · Ningbo, China</sub>
